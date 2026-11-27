@@ -1,0 +1,30 @@
+﻿=== New User+Device Cold-Start & 24h Window ===
+Valid debits:                999955
+Data start (UTC):            2026-05-03T00:00:28+00:00
+Day 3 cutoff (+72h UTC):     2026-05-06T00:00:28+00:00
+Total (user, device) pairs:  3082
+Pairs first seen > day 3:    178
+Debits within 24h (all amt): 610
+
+=== New Device <= 24h Flag Counts by Amount Threshold ===
+ threshold | flagged_txns |  users | labeled_hits
+-------------------------------------------------
+>=$    200 |          396 |    120 |           32
+>=$    300 |          323 |    107 |           32
+>=$    500 |          200 |     45 |           28
+
+=== Devices Used by 5+ Users (Debits Only) ===
+Count: 13
+d_832817 | users=14 | txns=  91 | median=$256.44 | top3: LUXE ELECTRONICS OUTLET (23), JEWELRY WHOLESALE CO (23), GIFTCARDS EXPRESS (22)
+d_847598 | users=14 | txns=  80 | median=$261.61 | top3: LUXE ELECTRONICS OUTLET (22), JEWELRY WHOLESALE CO (20), RESELL MARKET (13)
+d_772146 | users=11 | txns=  65 | median=$281.18 | top3: LUXE ELECTRONICS OUTLET (16), GIFTCARDS EXPRESS (13), PREPAID DEPOT (12)
+d_931250 | users=11 | txns=  62 | median=$263.83 | top3: RESELL MARKET (17), PREPAID DEPOT (15), GIFTCARDS EXPRESS (13)
+d_985129 | users=11 | txns=  62 | median=$252.52 | top3: GIFTCARDS EXPRESS (14), RESELL MARKET (13), LUXE ELECTRONICS OUTLET (13)
+d_904876 | users= 9 | txns=  56 | median=$275.89 | top3: GIFTCARDS EXPRESS (12), RESELL MARKET (12), PREPAID DEPOT (11)
+d_899055 | users= 9 | txns=  50 | median=$294.08 | top3: LUXE ELECTRONICS OUTLET (14), RESELL MARKET (12), PREPAID DEPOT (10)
+d_002848 | users= 6 | txns=1127 | median=$ 15.38 | top3: GEICO (26), NETFLIX (25), APPLE (23)
+d_002850 | users= 6 | txns= 409 | median=$ 18.00 | top3: MARRIOTT (12), INSTACART (9), ZELLE TRANSFER (9)
+d_002847 | users= 5 | txns=1773 | median=$ 15.65 | top3: WALMART (36), GRUBHUB (36), HILTON (34)
+d_002845 | users= 5 | txns= 660 | median=$ 35.98 | top3: WHOLE FOODS (16), STEAM (15), COSTCO (15)
+d_002851 | users= 5 | txns= 652 | median=$ 31.59 | top3: AMAZON (16), GOOGLE PLAY (14), WALMART (14)
+d_002852 | users= 5 | txns= 446 | median=$ 38.93 | top3: DOORDASH (13), NORDSTROM (11), PLANET FITNESS (11)

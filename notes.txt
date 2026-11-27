@@ -1,0 +1,63 @@
+I spent the first few minutes going through the csv to come up with a few tests the results of which I'll ground the rules on. 
+
+I asked gemini to write a script to which would load transactions.csv as str,drop exact dupes,count bad amount or timestamp or merchant rows, normalize merchant (upper, strip digits # punctuation). join the confirmed_fraud.csv and print labeled rows by user with merchant,amount,device, print devices used by 5+ users
+
+1M txns are difficult to profile for patterns, so I'm profiling the labels, with 190 rows its a more manageable set. THis would tell me what fraud shapes to lookout for before writing a rule. 
+Finding
+    amount < $5 (n=158, 53 users) - all 12 merhcants are the same shady ones,and only 1 of 158 is on a new device 
+    so that cant be used to base a rule,  The per-row list shows the same user making several small charges minutes apart.
+    amount >= $5 (n=32, 26 users) - 330 - 1753 , but 10/32 are 1st txn so thief buys multiple times. so there may be a rule in there. 
+
+Next, I need to test  whether the number of small charges in a short window separates fraud from normal users. Counting at any merchant, not just the 12 sus ones.
+
+Found 0 labeled below 12, 0 txns of any kind at 7-11, all 158 labeled at 12+.looks good, so rule 1 is 12+ <$5 charges in +-30 min. 
+895 unlabeled at 12+, same shape as labeled, maybe card testing nobody disputed (labels are incomplete), not FP.
+but 1053 txns blows the 1000 budget, so I'll flag once per burst, not per $2 charge.
+
+Results showed big txns  device new to the user, often 2-4 of them, 
+so test time since the user's first txn on that device, not just "first txn". 
+also looking at the 5+ user devices from the first eda, since 0 labels there doesn't mean safe. 
+
+very few txns happen in the first day after a user starts using a new device, but big labels are there, even the ones not the first buy. so what matters is how soon after the device shows up, not whether it's the first txn.
+in that window, $300 keeps every label. going higher starts dropping real fraud, going lower just adds unlabeled noise. so rule 2 is $300+ within 24h of a new device.
+
+the shared devices fall into two clear groups. a few accounts each with lots of small everyday spending look like household txns. 9 to 14 accounts each doing a few big resale buys looks like a ring. nothing in between, so rule 3 is a device on 8+ accounts. 
+no labels there, but it's the same merchants the takeover fraud uses, which reads like fraud nobody disputes.
+some ring txns fire both rules. they stay separate, but each txn gets one row in the output with every rule that fired, so analysts don't review it twice.
+
+the big labels all land at the same few resale merchants, so checking how amounts spread at those merchants for anything that stands out.
+
+most resale merchants spend in a similar range, but prepaid depot piles up right under $500, about 100 charges in the $460-500 range and almost none just above or below. none of those are labeled. looks like someone staying under a $500 limit, structuring or cash-out through prepaid cards.
+rule 4 = $460-499 debits at prepaid/gift-card merchants. proposed, - rests on one merchant and no labels to check it against.so the evidence is the volume and the sharp pileup right under $500.
+
+next, checking if a plain spend spike vs the user's own history works as rule 5, or if it's too noisy for the budget.
+
+spend spike vs the user's normal day catches almost all the big labels, but even at 10x it flags more than the whole review budget, and at 3x it's ~10k txns. rule 2 already catches every one of those labels for a fraction of the flags.
+rule 5 = daily spend way above the user's own normal. proposed, deferred- it re-finds rule 2's fraud at ~4x the cost and mostly flags people spending big shopping.
+
+build- gemini writes run.py (loading, rules, flags.csv, counts) reusing the explore scripts. I'd type the lines where a bug would hide and still run fine.
+r1 burst start- new user or >30 min gap starts a new burst, one card-testing run = one flag.
+r2 mask- device first seen after day 3, within 24h of first use, $300+.
+r3- count distinct users per device with transform so it lines up per txn. counting txns would make busy household devices look like rings.
+fixed gemini's flag rate print, it assumed a fraction not a per 1M number.
+r4- >=460 and <500, $500 itself is past the limit.
+flag rate- per 1M valid debits, same base the rules ran on.
+
+first run- 839 flags per 1M, under budget, all 190 labels covered, ~10s.
+validation + fixes in one gemini pass- validate.py checks what r2's unlabeled flags and r4's flags look like, then run.py gets the r3 change and the reason fixes.
+r2's unlabeled flags are all at the same resale merchants on devices new to one user each, same shape as the labeled takeovers, not random new-phone shoppers.
+r4 is mostly repeat behavior, most users have several charges just under $500, which is what structuring looks like. it's basically one merchant (prepaid depot).
+r3 was over half the budget on 7 devices with 0 labels. analysts work a ring per account, so one flag per user per ring device, same idea as r1 per burst.
+fixed r1 reason (it showed the +-30m count, not the burst size) and r2 reason (now has merchant and says first use by this user).
+no holdout for overfitting- cutoffs sit in natural gaps or are the lowest that keep every label, not fitted to them.
+
+checked against the labels- all 32 takeover buys are flagged rows, all 53 labeled card-testing bursts are flagged. but r1 is one row per burst, so a txn_id join only finds 42/190. added related_txn_ids with every txn in the burst, so coverage checks out by txn_id and analysts get the full list to reverse.
+rules doc - gemini drafts RULES.md (pattern, why it matters for atlas, evidence, flag count, fp tradeoff, what slips through for each of the 5) from rules.txt, notes and the script outputs.
+I verify every number against the runs (55 bursts, 323, 79, 103, 528 total), that r4 admits it's one merchant with no labels, and that r5's deferral cites the spike table.
+I write the prioritization section myself, why 1-4 are built and 5 isn't, and why I stopped at ~half the budget instead of loosening thresholds to fill it.
+correction - $300 is the highest cutoff that keeps every label, not the lowest. going lower only adds noise.
+reviewed RULES.md - gemini counted 60 dropped rows, really 45 (empty merchants were kept), had the $300 logic backwards, called rule 3 accounts compromised without proof. fixed all three.
+readme - gemini drafts README.md (run steps, cleaning, flag rate, labels note, cuts, more time, file map). I write the how I used AI section and check the numbers.
+
+reviewed README - made it clear all 190/190 labels are found when you check txn_id plus related_txn_ids, a txn_id-only join finds 42/190 because r1 is one row per burst. 
+added the what we let through line, moved dedup out of cuts, added requirements.txt and .gitignore.

@@ -1,0 +1,5 @@
+1)  12+ <$5 charges in +-30 min.
+2)  $300+ charge within 24h of a user starting on a device they never used before (ignore first 3 days of data, every device looks new then).
+3)  any charge on a device that 8+ different users are on.
+4)  $460-499 charges at prepaid/gift card places, people sitting just under $500.
+5)  day where a user spends way more than their normal day. not building it, catches the same stuff as 2 but floods the analysts.

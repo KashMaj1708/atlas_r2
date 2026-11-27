@@ -1,0 +1,30 @@
+﻿=== R2 Flags Not in confirmed_fraud.csv and Not on 8+ User Devices ===
+Total R2 flags:  323
+Filtered count:  184
+Distinct users:  45
+Distinct devices:45
+Top merchants:
+merchant_norm
+APPLE                      32
+LUXE ELECTRONICS OUTLET    32
+RESELL MARKET              28
+GIFTCARDS EXPRESS          26
+PREPAID DEPOT              23
+JEWELRY WHOLESALE CO       22
+BEST BUY                   21
+
+=== R4 Flags Summary ===
+Total R4 flags:  103
+Distinct users:  36
+Histogram of R4 flags per user:
+   1 flags:    6 users
+   2 flags:   13 users
+   3 flags:    5 users
+   4 flags:    7 users
+   5 flags:    3 users
+   6 flags:    1 users
+   7 flags:    1 users
+R4 merchant counts:
+merchant_norm
+PREPAID DEPOT        102
+GIFTCARDS EXPRESS      1

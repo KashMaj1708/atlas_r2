@@ -1,0 +1,480 @@
+﻿=== All Labeled Transactions (n=190) ===
+Transactions:   190
+Distinct users: 79
+
+Amount quantiles:
+  q=0.00: $0.51
+  q=0.05: $0.78
+  q=0.10: $1.03
+  q=0.25: $1.77
+  q=0.50: $3.11
+  q=0.75: $4.60
+  q=0.90: $874.36
+  q=0.95: $1,155.82
+  q=0.99: $1,567.20
+  q=1.00: $1,753.17
+  mean:   $168.53
+
+Top 15 normalized merchants:
+merchant_norm
+GAMETOP CREDITS            19
+DIGITALGOODS LLC           18
+DONATENOW ORG              15
+GLOBALPAY NET              15
+ONLINE MKT                 14
+QUICKSUB IO                14
+APPSTORE MICRO             14
+CLOUDHOST BASIC            13
+WEBSERVICES PRO            11
+VPN SECURE LTD              9
+EBOOKS DIRECT               8
+STREAMPLUS TRIAL            8
+BEST BUY                    7
+JEWELRY WHOLESALE CO        5
+LUXE ELECTRONICS OUTLET     5
+
+First txn for user on device: True=11 (5.8%), False=179
+  txn=t_74cbc766ea4c37c1 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:14:28Z | amount=$2.05 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_7c7dadb7dcdaddf3 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:18:38Z | amount=$2.07 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1caff2547651d11a | user=u_00017 | device=d_000026 | ts=2026-06-08T22:19:58Z | amount=$1.76 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_3da591dcbaf2ef05 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:26:00Z | amount=$4.69 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_41f507738bc48b02 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:31:07Z | amount=$3.75 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_74107d6b65ec9d24 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:37:00Z | amount=$3.42 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_201a89cfa19c5c8b | user=u_00017 | device=d_000026 | ts=2026-06-08T22:40:26Z | amount=$3.00 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_27787936d6c4034f | user=u_00127 | device=d_000178 | ts=2026-07-17T15:26:40Z | amount=$4.24 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_0e3703dd7510f553 | user=u_00127 | device=d_000178 | ts=2026-07-17T15:32:03Z | amount=$1.81 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_27b2bec6068b9eaf | user=u_00127 | device=d_000178 | ts=2026-07-17T15:36:44Z | amount=$2.18 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_1b41acd8066a51e2 | user=u_00134 | device=d_000186 | ts=2026-06-22T21:21:30Z | amount=$0.63 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_009da712864c4e42 | user=u_00134 | device=d_000186 | ts=2026-06-22T21:26:42Z | amount=$1.60 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_09d5eb904c64c26f | user=u_00134 | device=d_000186 | ts=2026-06-22T21:46:28Z | amount=$0.80 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_21336427efc89f6f | user=u_00208 | device=d_000288 | ts=2026-06-29T13:37:11Z | amount=$1.41 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_7dfeb7ef7fb2cc21 | user=u_00208 | device=d_000288 | ts=2026-06-29T13:42:04Z | amount=$1.57 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_03ac85d4180b9b13 | user=u_00213 | device=d_739614 | ts=2026-07-28T17:37:16Z | amount=$976.63 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_3743709201ec9e31 | user=u_00215 | device=d_815031 | ts=2026-07-22T10:32:49Z | amount=$581.30 | merchant=PREPAID DEPOT | first_on_device=False
+  txn=t_2db846a7faff305e | user=u_00216 | device=d_002849 | ts=2026-06-04T04:59:05Z | amount=$0.87 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_16164439bbefe13a | user=u_00216 | device=d_002849 | ts=2026-06-04T05:16:15Z | amount=$1.87 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_15eb775ae082c40f | user=u_00216 | device=d_002849 | ts=2026-06-04T05:24:18Z | amount=$2.93 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6a725cc4e1b3fed6 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:14:19Z | amount=$4.87 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_3fe7f8484ccc84e9 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:17:21Z | amount=$3.50 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_07a817ae624ea5f5 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:36:22Z | amount=$0.90 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_36e12be5c045b2fc | user=u_00217 | device=d_000301 | ts=2026-06-23T21:37:28Z | amount=$4.73 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_4c08b8a97020b810 | user=u_00261 | device=d_737139 | ts=2026-07-18T14:12:12Z | amount=$1705.86 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_056dbe442700d1a8 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:46:06Z | amount=$1.61 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_7c53ee20e674fab4 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:55:02Z | amount=$3.05 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_0d8cc8ce9087df51 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:56:26Z | amount=$3.21 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_145872503fec492d | user=u_00287 | device=d_000394 | ts=2026-06-22T20:59:18Z | amount=$1.12 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1d50c212187d2ed2 | user=u_00287 | device=d_000394 | ts=2026-06-22T21:03:48Z | amount=$3.13 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_1a27d57b6f84bfe1 | user=u_00287 | device=d_000394 | ts=2026-06-22T21:05:51Z | amount=$3.97 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_61ee18fe38f989ea | user=u_00287 | device=d_000394 | ts=2026-06-22T21:06:41Z | amount=$1.75 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_18d03b102aef720e | user=u_00306 | device=d_000423 | ts=2026-06-03T21:00:29Z | amount=$1.10 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_6cbc86949007a482 | user=u_00306 | device=d_000423 | ts=2026-06-03T21:11:22Z | amount=$1.06 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_278a54571a26cdd8 | user=u_00329 | device=d_949314 | ts=2026-06-21T18:01:18Z | amount=$403.93 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_7788405c70b7e17c | user=u_00331 | device=d_000457 | ts=2026-06-15T21:29:23Z | amount=$0.98 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_076df63564ff00b5 | user=u_00331 | device=d_000457 | ts=2026-06-15T21:34:06Z | amount=$2.76 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_305704447b5ea7bc | user=u_00331 | device=d_000457 | ts=2026-06-15T21:39:53Z | amount=$1.49 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_3fd48ca8ec652a94 | user=u_00331 | device=d_000457 | ts=2026-06-15T21:43:53Z | amount=$1.70 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_542a87502148f538 | user=u_00428 | device=d_987869 | ts=2026-07-03T18:09:25Z | amount=$1167.16 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_6f584823f51f9d99 | user=u_00496 | device=d_000695 | ts=2026-06-10T13:11:17Z | amount=$3.67 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_2983465fb3ec3f23 | user=u_00496 | device=d_000695 | ts=2026-06-10T13:23:28Z | amount=$2.67 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_4e6b695640938720 | user=u_00522 | device=d_000731 | ts=2026-05-07T16:58:44Z | amount=$3.36 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_3148913751c0f236 | user=u_00557 | device=d_773269 | ts=2026-07-18T17:50:49Z | amount=$1059.65 | merchant=BEST BUY | first_on_device=False
+  txn=t_0a2802aee55e0949 | user=u_00600 | device=d_839789 | ts=2026-07-16T21:04:28Z | amount=$673.69 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_14316dd578b22270 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:02:49Z | amount=$4.25 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_11d31aa4a2fc67b0 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:22:44Z | amount=$2.12 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_13d59dd4a9fe7bdd | user=u_00632 | device=d_000890 | ts=2026-07-31T13:30:12Z | amount=$2.41 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_684a6f71df5052db | user=u_00632 | device=d_000890 | ts=2026-07-31T13:37:25Z | amount=$2.24 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_37ebd4e315793cb3 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:40:23Z | amount=$3.72 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_54746f069f47846d | user=u_00676 | device=d_726059 | ts=2026-07-20T07:26:28Z | amount=$1063.84 | merchant=APPLE | first_on_device=True
+  txn=t_674a60386c2a9092 | user=u_00680 | device=d_000958 | ts=2026-05-15T09:06:26Z | amount=$0.91 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_07cf9396780a75db | user=u_00686 | device=d_709067 | ts=2026-07-24T04:58:29Z | amount=$1753.17 | merchant=APPLE | first_on_device=False
+  txn=t_403b38bbdae21eb5 | user=u_00693 | device=d_000975 | ts=2026-06-01T18:48:46Z | amount=$3.13 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_7823e4fe84b5590c | user=u_00693 | device=d_000975 | ts=2026-06-01T18:59:13Z | amount=$3.74 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_0e66427f6d10c279 | user=u_00727 | device=d_001023 | ts=2026-05-30T09:29:28Z | amount=$0.66 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1e7a57bd2aa04992 | user=u_00727 | device=d_001023 | ts=2026-05-30T09:49:54Z | amount=$2.32 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_2cc1f1ad12f8a4fc | user=u_00754 | device=d_001055 | ts=2026-07-11T02:22:43Z | amount=$3.33 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_38e87699d7f01da6 | user=u_00754 | device=d_001055 | ts=2026-07-11T02:35:34Z | amount=$4.58 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4efec2bd145e41c8 | user=u_00771 | device=d_001076 | ts=2026-07-20T01:12:19Z | amount=$1.42 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_142d3881262ee64d | user=u_00776 | device=d_001084 | ts=2026-07-19T21:33:37Z | amount=$2.77 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_31ff3d9d2e0b38f7 | user=u_00785 | device=d_858104 | ts=2026-07-13T02:05:29Z | amount=$573.21 | merchant=BEST BUY | first_on_device=False
+  txn=t_0f44ac5c0bf06efb | user=u_00794 | device=d_001110 | ts=2026-05-19T01:00:06Z | amount=$2.57 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_78e40dabc3b30fb1 | user=u_00801 | device=d_788486 | ts=2026-07-20T15:01:17Z | amount=$453.89 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=True
+  txn=t_5f98b5ffc261f661 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:36:29Z | amount=$4.83 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_2149dda5b883cc20 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:39:14Z | amount=$4.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_2b90075da4490d9b | user=u_00828 | device=d_001157 | ts=2026-07-17T20:44:12Z | amount=$4.71 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7babcca4fcb53c97 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:47:09Z | amount=$1.94 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_097c661d2b491deb | user=u_00828 | device=d_001157 | ts=2026-07-17T20:51:07Z | amount=$2.45 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4724766d5be0c8c7 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:58:54Z | amount=$4.78 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_1c3a6f2292137066 | user=u_00829 | device=d_001158 | ts=2026-07-25T20:34:02Z | amount=$2.87 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_66d7460b1163d0be | user=u_00829 | device=d_001158 | ts=2026-07-25T20:41:27Z | amount=$1.75 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_7cbb32bd84732bb5 | user=u_00862 | device=d_001206 | ts=2026-07-25T07:59:04Z | amount=$2.32 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4fd1e6d3906090da | user=u_00862 | device=d_001206 | ts=2026-07-25T08:12:31Z | amount=$4.29 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_61a9335c54fb23bb | user=u_00902 | device=d_001261 | ts=2026-07-23T20:19:43Z | amount=$2.61 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_0c61e8e6ac3b374b | user=u_00902 | device=d_001261 | ts=2026-07-23T20:39:39Z | amount=$4.57 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_233f8c7d5ed90efb | user=u_00915 | device=d_001281 | ts=2026-05-22T18:01:25Z | amount=$3.48 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_21700256dda49bf2 | user=u_00915 | device=d_001281 | ts=2026-05-22T18:03:57Z | amount=$3.82 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_0598cd85afc8a98d | user=u_00915 | device=d_001281 | ts=2026-05-22T18:12:59Z | amount=$4.01 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_222ebed4cf0951e2 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:29:39Z | amount=$4.10 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_285da300e7db7071 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:32:45Z | amount=$1.42 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_6767661e2080380a | user=u_00930 | device=d_001301 | ts=2026-07-27T08:42:46Z | amount=$2.14 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_0c74910da428c806 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:46:15Z | amount=$1.94 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_05b1ff92bceabcaa | user=u_00946 | device=d_932918 | ts=2026-07-08T08:59:16Z | amount=$1141.97 | merchant=BEST BUY | first_on_device=False
+  txn=t_7e90b351fd545dec | user=u_00950 | device=d_001329 | ts=2026-06-16T10:38:32Z | amount=$2.09 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_22c2e63c88b4b9d6 | user=u_00950 | device=d_001329 | ts=2026-06-16T10:41:03Z | amount=$0.90 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_366bd4b252800c45 | user=u_00950 | device=d_001329 | ts=2026-06-16T10:45:52Z | amount=$1.16 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_50db13ea273844cd | user=u_00995 | device=d_001390 | ts=2026-06-03T03:13:34Z | amount=$4.08 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_29131ec1a354f8fa | user=u_01026 | device=d_001435 | ts=2026-05-16T03:43:46Z | amount=$0.84 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_5ed1b474497f0755 | user=u_01026 | device=d_001435 | ts=2026-05-16T03:57:53Z | amount=$3.07 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_111f4b2454178c37 | user=u_01040 | device=d_808534 | ts=2026-07-21T12:18:14Z | amount=$548.74 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_4ed24444689fcce3 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:23:58Z | amount=$0.77 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_021c6c0ddcf73cb2 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:30:23Z | amount=$4.22 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_69065acfa2cd0ef2 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:37:05Z | amount=$3.09 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_513978d64d763304 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:40:51Z | amount=$2.78 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_6fc7739cbb1dc94e | user=u_01222 | device=d_871301 | ts=2026-07-16T04:23:01Z | amount=$330.63 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_1bd601a25526684a | user=u_01255 | device=d_001757 | ts=2026-05-05T00:50:54Z | amount=$0.51 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_6147b38ea54e92f6 | user=u_01255 | device=d_001757 | ts=2026-05-05T00:59:16Z | amount=$2.55 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_724989024de7eed4 | user=u_01282 | device=d_864334 | ts=2026-06-20T21:54:36Z | amount=$1550.06 | merchant=BEST BUY | first_on_device=True
+  txn=t_4364bc9f6ce56d11 | user=u_01282 | device=d_864334 | ts=2026-06-21T00:08:36Z | amount=$781.84 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_239e34575c9f6974 | user=u_01282 | device=d_864334 | ts=2026-06-21T02:16:36Z | amount=$966.64 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_279a8dc50a53c5df | user=u_01295 | device=d_001809 | ts=2026-06-17T08:00:50Z | amount=$2.37 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_6ac2f20e6959309d | user=u_01295 | device=d_001809 | ts=2026-06-17T08:09:26Z | amount=$3.97 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1cd17dba443ae3c7 | user=u_01295 | device=d_001809 | ts=2026-06-17T08:13:48Z | amount=$4.09 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_53516ab1c54a289e | user=u_01362 | device=d_859441 | ts=2026-06-29T06:54:37Z | amount=$632.46 | merchant=PREPAID DEPOT | first_on_device=False
+  txn=t_488e2a087910c27a | user=u_01367 | device=d_712924 | ts=2026-06-27T10:12:29Z | amount=$1308.45 | merchant=PREPAID DEPOT | first_on_device=True
+  txn=t_0ab360dc1aaa7b75 | user=u_01367 | device=d_712924 | ts=2026-06-27T10:18:29Z | amount=$948.85 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_2784a074eceba836 | user=u_01367 | device=d_712924 | ts=2026-06-27T10:33:29Z | amount=$441.63 | merchant=BEST BUY | first_on_device=False
+  txn=t_2200a6ed21df4a2b | user=u_01367 | device=d_712924 | ts=2026-06-27T14:08:29Z | amount=$975.18 | merchant=GIFTCARDS EXPRESS | first_on_device=False
+  txn=t_2d093d99787810b0 | user=u_01374 | device=d_001917 | ts=2026-07-15T07:34:19Z | amount=$0.66 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6f07a64c5f08f14e | user=u_01374 | device=d_001917 | ts=2026-07-15T07:41:35Z | amount=$1.51 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_4416a6d041110016 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:23:48Z | amount=$0.96 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_20503f6ad7784297 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:25:43Z | amount=$3.49 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7ac2579b8fe69ea1 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:26:46Z | amount=$2.39 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_6eab320428cae025 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:41:27Z | amount=$1.21 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_233408e1f8fb25dc | user=u_01399 | device=d_001953 | ts=2026-07-04T11:46:15Z | amount=$1.54 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_4e4dbf22836fd55f | user=u_01417 | device=d_905062 | ts=2026-06-27T12:33:56Z | amount=$1441.80 | merchant=PREPAID DEPOT | first_on_device=True
+  txn=t_06ebc713229427e7 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:12:25Z | amount=$1.31 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_0a86ae7eb5d9e7ed | user=u_01419 | device=d_001984 | ts=2026-05-06T07:16:32Z | amount=$0.70 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_7428cf385b4f4b5b | user=u_01419 | device=d_001984 | ts=2026-05-06T07:18:13Z | amount=$4.70 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_49341c630619bc04 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:22:00Z | amount=$1.26 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_77fa15ddd65bfca5 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:25:21Z | amount=$1.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_70560bcde9041dd3 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:34:46Z | amount=$4.53 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_1d576bc5197a37a5 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:45:04Z | amount=$3.36 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_6ab7e6a682384930 | user=u_01458 | device=d_002037 | ts=2026-05-21T03:28:40Z | amount=$4.81 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_10a2eb8d264448a9 | user=u_01458 | device=d_002037 | ts=2026-05-21T03:37:13Z | amount=$3.31 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_1fc901bb220ab9a4 | user=u_01463 | device=d_857915 | ts=2026-06-29T17:29:27Z | amount=$1440.58 | merchant=APPLE | first_on_device=True
+  txn=t_45bfa307d3a4b648 | user=u_01467 | device=d_002049 | ts=2026-07-01T00:59:25Z | amount=$2.46 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_2d48d8bf139a8a28 | user=u_01477 | device=d_002061 | ts=2026-05-19T05:46:45Z | amount=$3.09 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_7e015b5eb3e6e992 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:23:59Z | amount=$1.48 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_468db7cd90320899 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:26:42Z | amount=$2.45 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7c825b169ff88e78 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:27:06Z | amount=$4.93 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_3642cb7a415455fc | user=u_01484 | device=d_002070 | ts=2026-07-16T02:38:44Z | amount=$3.26 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_54b74c131d467e45 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:41:13Z | amount=$4.17 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_0d531168bc475fed | user=u_01484 | device=d_002070 | ts=2026-07-16T02:45:30Z | amount=$1.37 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_05c2ff9527f4dd70 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:47:14Z | amount=$4.69 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_4fb20f52faebc724 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:52:07Z | amount=$2.28 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_43a4bcbbac8f4888 | user=u_01516 | device=d_002119 | ts=2026-06-16T08:55:14Z | amount=$2.11 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_02515f003fa130c1 | user=u_01516 | device=d_002119 | ts=2026-06-16T09:01:15Z | amount=$1.73 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_54657cb8ff9a8462 | user=u_01516 | device=d_002119 | ts=2026-06-16T09:04:01Z | amount=$3.37 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_6693502fa17bbf2f | user=u_01516 | device=d_002119 | ts=2026-06-16T09:05:25Z | amount=$3.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_3ac6ff0c11636ab1 | user=u_01542 | device=d_905902 | ts=2026-07-25T18:48:19Z | amount=$1342.52 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_7143a5f2722897bb | user=u_01554 | device=d_002167 | ts=2026-07-04T03:15:45Z | amount=$2.78 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_223aa9a0e05bb030 | user=u_01554 | device=d_002167 | ts=2026-07-04T03:20:31Z | amount=$0.55 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_18bd91d64cac08c7 | user=u_01554 | device=d_002167 | ts=2026-07-04T03:31:33Z | amount=$4.76 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_17d0eddedaf0969e | user=u_01554 | device=d_002167 | ts=2026-07-04T03:40:56Z | amount=$3.24 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_268658754380bb9a | user=u_01584 | device=d_002212 | ts=2026-05-19T17:12:46Z | amount=$0.79 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_79c0b4e984b08cc1 | user=u_01584 | device=d_002212 | ts=2026-05-19T17:14:43Z | amount=$4.89 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_5b7c26099d229f23 | user=u_01584 | device=d_002212 | ts=2026-05-19T17:37:22Z | amount=$4.96 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_3fc46c25b72c8ba5 | user=u_01595 | device=d_002228 | ts=2026-07-14T16:06:42Z | amount=$3.04 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_5de3be25476dfe2a | user=u_01595 | device=d_002228 | ts=2026-07-14T16:14:38Z | amount=$3.46 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_013a20ecb57a68a2 | user=u_01626 | device=d_743104 | ts=2026-07-18T20:06:51Z | amount=$1346.80 | merchant=APPLE | first_on_device=True
+  txn=t_3ffc97899c6dfb62 | user=u_01633 | device=d_937470 | ts=2026-07-18T21:39:16Z | amount=$860.05 | merchant=RESELL MARKET | first_on_device=True
+  txn=t_19f767a00f151165 | user=u_01662 | device=d_002320 | ts=2026-07-25T11:22:23Z | amount=$0.60 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_52b649445ec24cdc | user=u_01662 | device=d_002320 | ts=2026-07-25T11:23:09Z | amount=$2.83 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_3b116b270ce409d2 | user=u_01662 | device=d_002320 | ts=2026-07-25T11:36:27Z | amount=$2.68 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_60aad19b69324879 | user=u_01677 | device=d_002344 | ts=2026-05-03T07:16:00Z | amount=$1.91 | merchant=GAMETOP CREDITS | first_on_device=True
+  txn=t_0c9c24fbaa5e4a75 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:32:55Z | amount=$2.72 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_46974935a2858501 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:36:11Z | amount=$4.60 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_18c09eb3f9186fa2 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:56:24Z | amount=$3.47 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_0ac26f0d533ebb63 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:57:05Z | amount=$3.67 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4ed3656a9be2a019 | user=u_01726 | device=d_002417 | ts=2026-07-08T12:45:49Z | amount=$4.76 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_4c34522b5ad4f7df | user=u_01726 | device=d_002417 | ts=2026-07-08T12:52:35Z | amount=$3.47 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_1b639f3d56b3ec11 | user=u_01726 | device=d_002417 | ts=2026-07-08T12:56:50Z | amount=$3.69 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_4f9e12fce74c765a | user=u_01726 | device=d_002417 | ts=2026-07-08T13:04:58Z | amount=$1.59 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_39b6399a4a67f65c | user=u_01751 | device=d_002454 | ts=2026-06-16T04:47:09Z | amount=$3.99 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_4590973e4a0f991a | user=u_01751 | device=d_002454 | ts=2026-06-16T04:51:32Z | amount=$1.11 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_61395772bf63c5df | user=u_01770 | device=d_865092 | ts=2026-06-25T01:31:10Z | amount=$1046.26 | merchant=APPLE | first_on_device=False
+  txn=t_47052307d17b0847 | user=u_01773 | device=d_708294 | ts=2026-07-03T20:11:06Z | amount=$1074.74 | merchant=BEST BUY | first_on_device=True
+  txn=t_7c7ea88987fd328f | user=u_01773 | device=d_708294 | ts=2026-07-03T22:45:06Z | amount=$697.80 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_7d604c8db90f4671 | user=u_01814 | device=d_002544 | ts=2026-07-11T01:35:15Z | amount=$3.40 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_48b7535198cb89aa | user=u_01814 | device=d_002544 | ts=2026-07-11T01:50:28Z | amount=$0.73 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_28cc1b82e131b394 | user=u_01818 | device=d_002549 | ts=2026-07-15T06:59:37Z | amount=$3.55 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_53115318a2fe74d0 | user=u_01818 | device=d_002549 | ts=2026-07-15T07:02:29Z | amount=$2.50 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6b44a3b6d0b40578 | user=u_01818 | device=d_002549 | ts=2026-07-15T07:08:00Z | amount=$2.18 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_6b23b121bb8e8aad | user=u_01847 | device=d_768933 | ts=2026-07-19T22:15:47Z | amount=$866.08 | merchant=BEST BUY | first_on_device=True
+  txn=t_2a71aba17c3ec7eb | user=u_01863 | device=d_741671 | ts=2026-07-17T02:56:45Z | amount=$1440.47 | merchant=GIFTCARDS EXPRESS | first_on_device=False
+  txn=t_7aef9c3ec6b4205a | user=u_01882 | device=d_002640 | ts=2026-06-05T04:19:52Z | amount=$4.60 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_113c0b38f0ee93af | user=u_01882 | device=d_002640 | ts=2026-06-05T04:22:15Z | amount=$4.39 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_644825ea13d12928 | user=u_01882 | device=d_002640 | ts=2026-06-05T04:29:48Z | amount=$0.64 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_52d55895dc6eb973 | user=u_01882 | device=d_002640 | ts=2026-06-05T04:59:29Z | amount=$1.03 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_531718e6922e5a3b | user=u_01889 | device=d_002649 | ts=2026-05-07T11:58:10Z | amount=$1.86 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_66fd1738d3fa81fe | user=u_01889 | device=d_002649 | ts=2026-05-07T12:02:50Z | amount=$2.72 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_37224a62f646a9ee | user=u_01889 | device=d_002649 | ts=2026-05-07T12:09:43Z | amount=$4.92 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_7b2a3911f9b0ef06 | user=u_01889 | device=d_002649 | ts=2026-05-07T12:14:22Z | amount=$3.46 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_778e610526052106 | user=u_01903 | device=d_002666 | ts=2026-06-03T06:14:22Z | amount=$1.45 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_2f7e25e4184393cb | user=u_01951 | device=d_002733 | ts=2026-06-21T07:44:11Z | amount=$2.12 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_66c730686866e449 | user=u_01951 | device=d_002733 | ts=2026-06-21T07:46:27Z | amount=$2.14 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_5e16d3c633001cee | user=u_01951 | device=d_002733 | ts=2026-06-21T07:49:06Z | amount=$1.69 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_3cde5987f58ed4c0 | user=u_01951 | device=d_002733 | ts=2026-06-21T07:54:15Z | amount=$4.25 | merchant=DONATENOW ORG | first_on_device=False
+
+=== Labeled Transactions: amount < $5 (n=158) ===
+Transactions:   158
+Distinct users: 53
+
+Amount quantiles:
+  q=0.00: $0.51
+  q=0.05: $0.73
+  q=0.10: $0.91
+  q=0.25: $1.59
+  q=0.50: $2.67
+  q=0.75: $3.69
+  q=0.90: $4.60
+  q=0.95: $4.76
+  q=0.99: $4.92
+  q=1.00: $4.96
+  mean:   $2.69
+
+Top 15 normalized merchants:
+merchant_norm
+GAMETOP CREDITS     19
+DIGITALGOODS LLC    18
+DONATENOW ORG       15
+GLOBALPAY NET       15
+ONLINE MKT          14
+QUICKSUB IO         14
+APPSTORE MICRO      14
+CLOUDHOST BASIC     13
+WEBSERVICES PRO     11
+VPN SECURE LTD       9
+EBOOKS DIRECT        8
+STREAMPLUS TRIAL     8
+
+First txn for user on device: True=1 (0.6%), False=157
+  txn=t_74cbc766ea4c37c1 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:14:28Z | amount=$2.05 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_7c7dadb7dcdaddf3 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:18:38Z | amount=$2.07 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1caff2547651d11a | user=u_00017 | device=d_000026 | ts=2026-06-08T22:19:58Z | amount=$1.76 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_3da591dcbaf2ef05 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:26:00Z | amount=$4.69 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_41f507738bc48b02 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:31:07Z | amount=$3.75 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_74107d6b65ec9d24 | user=u_00017 | device=d_000026 | ts=2026-06-08T22:37:00Z | amount=$3.42 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_201a89cfa19c5c8b | user=u_00017 | device=d_000026 | ts=2026-06-08T22:40:26Z | amount=$3.00 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_27787936d6c4034f | user=u_00127 | device=d_000178 | ts=2026-07-17T15:26:40Z | amount=$4.24 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_0e3703dd7510f553 | user=u_00127 | device=d_000178 | ts=2026-07-17T15:32:03Z | amount=$1.81 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_27b2bec6068b9eaf | user=u_00127 | device=d_000178 | ts=2026-07-17T15:36:44Z | amount=$2.18 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_1b41acd8066a51e2 | user=u_00134 | device=d_000186 | ts=2026-06-22T21:21:30Z | amount=$0.63 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_009da712864c4e42 | user=u_00134 | device=d_000186 | ts=2026-06-22T21:26:42Z | amount=$1.60 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_09d5eb904c64c26f | user=u_00134 | device=d_000186 | ts=2026-06-22T21:46:28Z | amount=$0.80 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_21336427efc89f6f | user=u_00208 | device=d_000288 | ts=2026-06-29T13:37:11Z | amount=$1.41 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_7dfeb7ef7fb2cc21 | user=u_00208 | device=d_000288 | ts=2026-06-29T13:42:04Z | amount=$1.57 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_2db846a7faff305e | user=u_00216 | device=d_002849 | ts=2026-06-04T04:59:05Z | amount=$0.87 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_16164439bbefe13a | user=u_00216 | device=d_002849 | ts=2026-06-04T05:16:15Z | amount=$1.87 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_15eb775ae082c40f | user=u_00216 | device=d_002849 | ts=2026-06-04T05:24:18Z | amount=$2.93 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6a725cc4e1b3fed6 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:14:19Z | amount=$4.87 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_3fe7f8484ccc84e9 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:17:21Z | amount=$3.50 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_07a817ae624ea5f5 | user=u_00217 | device=d_000301 | ts=2026-06-23T21:36:22Z | amount=$0.90 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_36e12be5c045b2fc | user=u_00217 | device=d_000301 | ts=2026-06-23T21:37:28Z | amount=$4.73 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_056dbe442700d1a8 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:46:06Z | amount=$1.61 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_7c53ee20e674fab4 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:55:02Z | amount=$3.05 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_0d8cc8ce9087df51 | user=u_00287 | device=d_000394 | ts=2026-06-22T20:56:26Z | amount=$3.21 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_145872503fec492d | user=u_00287 | device=d_000394 | ts=2026-06-22T20:59:18Z | amount=$1.12 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1d50c212187d2ed2 | user=u_00287 | device=d_000394 | ts=2026-06-22T21:03:48Z | amount=$3.13 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_1a27d57b6f84bfe1 | user=u_00287 | device=d_000394 | ts=2026-06-22T21:05:51Z | amount=$3.97 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_61ee18fe38f989ea | user=u_00287 | device=d_000394 | ts=2026-06-22T21:06:41Z | amount=$1.75 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_18d03b102aef720e | user=u_00306 | device=d_000423 | ts=2026-06-03T21:00:29Z | amount=$1.10 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_6cbc86949007a482 | user=u_00306 | device=d_000423 | ts=2026-06-03T21:11:22Z | amount=$1.06 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_7788405c70b7e17c | user=u_00331 | device=d_000457 | ts=2026-06-15T21:29:23Z | amount=$0.98 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_076df63564ff00b5 | user=u_00331 | device=d_000457 | ts=2026-06-15T21:34:06Z | amount=$2.76 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_305704447b5ea7bc | user=u_00331 | device=d_000457 | ts=2026-06-15T21:39:53Z | amount=$1.49 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_3fd48ca8ec652a94 | user=u_00331 | device=d_000457 | ts=2026-06-15T21:43:53Z | amount=$1.70 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_6f584823f51f9d99 | user=u_00496 | device=d_000695 | ts=2026-06-10T13:11:17Z | amount=$3.67 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_2983465fb3ec3f23 | user=u_00496 | device=d_000695 | ts=2026-06-10T13:23:28Z | amount=$2.67 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_4e6b695640938720 | user=u_00522 | device=d_000731 | ts=2026-05-07T16:58:44Z | amount=$3.36 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_14316dd578b22270 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:02:49Z | amount=$4.25 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_11d31aa4a2fc67b0 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:22:44Z | amount=$2.12 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_13d59dd4a9fe7bdd | user=u_00632 | device=d_000890 | ts=2026-07-31T13:30:12Z | amount=$2.41 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_684a6f71df5052db | user=u_00632 | device=d_000890 | ts=2026-07-31T13:37:25Z | amount=$2.24 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_37ebd4e315793cb3 | user=u_00632 | device=d_000890 | ts=2026-07-31T13:40:23Z | amount=$3.72 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_674a60386c2a9092 | user=u_00680 | device=d_000958 | ts=2026-05-15T09:06:26Z | amount=$0.91 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_403b38bbdae21eb5 | user=u_00693 | device=d_000975 | ts=2026-06-01T18:48:46Z | amount=$3.13 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_7823e4fe84b5590c | user=u_00693 | device=d_000975 | ts=2026-06-01T18:59:13Z | amount=$3.74 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_0e66427f6d10c279 | user=u_00727 | device=d_001023 | ts=2026-05-30T09:29:28Z | amount=$0.66 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1e7a57bd2aa04992 | user=u_00727 | device=d_001023 | ts=2026-05-30T09:49:54Z | amount=$2.32 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_2cc1f1ad12f8a4fc | user=u_00754 | device=d_001055 | ts=2026-07-11T02:22:43Z | amount=$3.33 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_38e87699d7f01da6 | user=u_00754 | device=d_001055 | ts=2026-07-11T02:35:34Z | amount=$4.58 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4efec2bd145e41c8 | user=u_00771 | device=d_001076 | ts=2026-07-20T01:12:19Z | amount=$1.42 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_142d3881262ee64d | user=u_00776 | device=d_001084 | ts=2026-07-19T21:33:37Z | amount=$2.77 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_0f44ac5c0bf06efb | user=u_00794 | device=d_001110 | ts=2026-05-19T01:00:06Z | amount=$2.57 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_5f98b5ffc261f661 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:36:29Z | amount=$4.83 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_2149dda5b883cc20 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:39:14Z | amount=$4.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_2b90075da4490d9b | user=u_00828 | device=d_001157 | ts=2026-07-17T20:44:12Z | amount=$4.71 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7babcca4fcb53c97 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:47:09Z | amount=$1.94 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_097c661d2b491deb | user=u_00828 | device=d_001157 | ts=2026-07-17T20:51:07Z | amount=$2.45 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4724766d5be0c8c7 | user=u_00828 | device=d_001157 | ts=2026-07-17T20:58:54Z | amount=$4.78 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_1c3a6f2292137066 | user=u_00829 | device=d_001158 | ts=2026-07-25T20:34:02Z | amount=$2.87 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_66d7460b1163d0be | user=u_00829 | device=d_001158 | ts=2026-07-25T20:41:27Z | amount=$1.75 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_7cbb32bd84732bb5 | user=u_00862 | device=d_001206 | ts=2026-07-25T07:59:04Z | amount=$2.32 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4fd1e6d3906090da | user=u_00862 | device=d_001206 | ts=2026-07-25T08:12:31Z | amount=$4.29 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_61a9335c54fb23bb | user=u_00902 | device=d_001261 | ts=2026-07-23T20:19:43Z | amount=$2.61 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_0c61e8e6ac3b374b | user=u_00902 | device=d_001261 | ts=2026-07-23T20:39:39Z | amount=$4.57 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_233f8c7d5ed90efb | user=u_00915 | device=d_001281 | ts=2026-05-22T18:01:25Z | amount=$3.48 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_21700256dda49bf2 | user=u_00915 | device=d_001281 | ts=2026-05-22T18:03:57Z | amount=$3.82 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_0598cd85afc8a98d | user=u_00915 | device=d_001281 | ts=2026-05-22T18:12:59Z | amount=$4.01 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_222ebed4cf0951e2 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:29:39Z | amount=$4.10 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_285da300e7db7071 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:32:45Z | amount=$1.42 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_6767661e2080380a | user=u_00930 | device=d_001301 | ts=2026-07-27T08:42:46Z | amount=$2.14 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_0c74910da428c806 | user=u_00930 | device=d_001301 | ts=2026-07-27T08:46:15Z | amount=$1.94 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_7e90b351fd545dec | user=u_00950 | device=d_001329 | ts=2026-06-16T10:38:32Z | amount=$2.09 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_22c2e63c88b4b9d6 | user=u_00950 | device=d_001329 | ts=2026-06-16T10:41:03Z | amount=$0.90 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_366bd4b252800c45 | user=u_00950 | device=d_001329 | ts=2026-06-16T10:45:52Z | amount=$1.16 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_50db13ea273844cd | user=u_00995 | device=d_001390 | ts=2026-06-03T03:13:34Z | amount=$4.08 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_29131ec1a354f8fa | user=u_01026 | device=d_001435 | ts=2026-05-16T03:43:46Z | amount=$0.84 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_5ed1b474497f0755 | user=u_01026 | device=d_001435 | ts=2026-05-16T03:57:53Z | amount=$3.07 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_4ed24444689fcce3 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:23:58Z | amount=$0.77 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_021c6c0ddcf73cb2 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:30:23Z | amount=$4.22 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_69065acfa2cd0ef2 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:37:05Z | amount=$3.09 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_513978d64d763304 | user=u_01169 | device=d_001642 | ts=2026-05-11T14:40:51Z | amount=$2.78 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1bd601a25526684a | user=u_01255 | device=d_001757 | ts=2026-05-05T00:50:54Z | amount=$0.51 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_6147b38ea54e92f6 | user=u_01255 | device=d_001757 | ts=2026-05-05T00:59:16Z | amount=$2.55 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_279a8dc50a53c5df | user=u_01295 | device=d_001809 | ts=2026-06-17T08:00:50Z | amount=$2.37 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_6ac2f20e6959309d | user=u_01295 | device=d_001809 | ts=2026-06-17T08:09:26Z | amount=$3.97 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_1cd17dba443ae3c7 | user=u_01295 | device=d_001809 | ts=2026-06-17T08:13:48Z | amount=$4.09 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_2d093d99787810b0 | user=u_01374 | device=d_001917 | ts=2026-07-15T07:34:19Z | amount=$0.66 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6f07a64c5f08f14e | user=u_01374 | device=d_001917 | ts=2026-07-15T07:41:35Z | amount=$1.51 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_4416a6d041110016 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:23:48Z | amount=$0.96 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_20503f6ad7784297 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:25:43Z | amount=$3.49 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7ac2579b8fe69ea1 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:26:46Z | amount=$2.39 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_6eab320428cae025 | user=u_01399 | device=d_001953 | ts=2026-07-04T11:41:27Z | amount=$1.21 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_233408e1f8fb25dc | user=u_01399 | device=d_001953 | ts=2026-07-04T11:46:15Z | amount=$1.54 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_06ebc713229427e7 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:12:25Z | amount=$1.31 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_0a86ae7eb5d9e7ed | user=u_01419 | device=d_001984 | ts=2026-05-06T07:16:32Z | amount=$0.70 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_7428cf385b4f4b5b | user=u_01419 | device=d_001984 | ts=2026-05-06T07:18:13Z | amount=$4.70 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_49341c630619bc04 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:22:00Z | amount=$1.26 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_77fa15ddd65bfca5 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:25:21Z | amount=$1.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_70560bcde9041dd3 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:34:46Z | amount=$4.53 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_1d576bc5197a37a5 | user=u_01419 | device=d_001984 | ts=2026-05-06T07:45:04Z | amount=$3.36 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_6ab7e6a682384930 | user=u_01458 | device=d_002037 | ts=2026-05-21T03:28:40Z | amount=$4.81 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_10a2eb8d264448a9 | user=u_01458 | device=d_002037 | ts=2026-05-21T03:37:13Z | amount=$3.31 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_45bfa307d3a4b648 | user=u_01467 | device=d_002049 | ts=2026-07-01T00:59:25Z | amount=$2.46 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_2d48d8bf139a8a28 | user=u_01477 | device=d_002061 | ts=2026-05-19T05:46:45Z | amount=$3.09 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_7e015b5eb3e6e992 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:23:59Z | amount=$1.48 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_468db7cd90320899 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:26:42Z | amount=$2.45 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_7c825b169ff88e78 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:27:06Z | amount=$4.93 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_3642cb7a415455fc | user=u_01484 | device=d_002070 | ts=2026-07-16T02:38:44Z | amount=$3.26 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_54b74c131d467e45 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:41:13Z | amount=$4.17 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_0d531168bc475fed | user=u_01484 | device=d_002070 | ts=2026-07-16T02:45:30Z | amount=$1.37 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_05c2ff9527f4dd70 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:47:14Z | amount=$4.69 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_4fb20f52faebc724 | user=u_01484 | device=d_002070 | ts=2026-07-16T02:52:07Z | amount=$2.28 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_43a4bcbbac8f4888 | user=u_01516 | device=d_002119 | ts=2026-06-16T08:55:14Z | amount=$2.11 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_02515f003fa130c1 | user=u_01516 | device=d_002119 | ts=2026-06-16T09:01:15Z | amount=$1.73 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_54657cb8ff9a8462 | user=u_01516 | device=d_002119 | ts=2026-06-16T09:04:01Z | amount=$3.37 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_6693502fa17bbf2f | user=u_01516 | device=d_002119 | ts=2026-06-16T09:05:25Z | amount=$3.46 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_7143a5f2722897bb | user=u_01554 | device=d_002167 | ts=2026-07-04T03:15:45Z | amount=$2.78 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_223aa9a0e05bb030 | user=u_01554 | device=d_002167 | ts=2026-07-04T03:20:31Z | amount=$0.55 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_18bd91d64cac08c7 | user=u_01554 | device=d_002167 | ts=2026-07-04T03:31:33Z | amount=$4.76 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_17d0eddedaf0969e | user=u_01554 | device=d_002167 | ts=2026-07-04T03:40:56Z | amount=$3.24 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_268658754380bb9a | user=u_01584 | device=d_002212 | ts=2026-05-19T17:12:46Z | amount=$0.79 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_79c0b4e984b08cc1 | user=u_01584 | device=d_002212 | ts=2026-05-19T17:14:43Z | amount=$4.89 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_5b7c26099d229f23 | user=u_01584 | device=d_002212 | ts=2026-05-19T17:37:22Z | amount=$4.96 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_3fc46c25b72c8ba5 | user=u_01595 | device=d_002228 | ts=2026-07-14T16:06:42Z | amount=$3.04 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_5de3be25476dfe2a | user=u_01595 | device=d_002228 | ts=2026-07-14T16:14:38Z | amount=$3.46 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_19f767a00f151165 | user=u_01662 | device=d_002320 | ts=2026-07-25T11:22:23Z | amount=$0.60 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_52b649445ec24cdc | user=u_01662 | device=d_002320 | ts=2026-07-25T11:23:09Z | amount=$2.83 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_3b116b270ce409d2 | user=u_01662 | device=d_002320 | ts=2026-07-25T11:36:27Z | amount=$2.68 | merchant=STREAMPLUS TRIAL | first_on_device=False
+  txn=t_60aad19b69324879 | user=u_01677 | device=d_002344 | ts=2026-05-03T07:16:00Z | amount=$1.91 | merchant=GAMETOP CREDITS | first_on_device=True
+  txn=t_0c9c24fbaa5e4a75 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:32:55Z | amount=$2.72 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_46974935a2858501 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:36:11Z | amount=$4.60 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_18c09eb3f9186fa2 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:56:24Z | amount=$3.47 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_0ac26f0d533ebb63 | user=u_01678 | device=d_002346 | ts=2026-05-03T08:57:05Z | amount=$3.67 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_4ed3656a9be2a019 | user=u_01726 | device=d_002417 | ts=2026-07-08T12:45:49Z | amount=$4.76 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_4c34522b5ad4f7df | user=u_01726 | device=d_002417 | ts=2026-07-08T12:52:35Z | amount=$3.47 | merchant=EBOOKS DIRECT | first_on_device=False
+  txn=t_1b639f3d56b3ec11 | user=u_01726 | device=d_002417 | ts=2026-07-08T12:56:50Z | amount=$3.69 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_4f9e12fce74c765a | user=u_01726 | device=d_002417 | ts=2026-07-08T13:04:58Z | amount=$1.59 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_39b6399a4a67f65c | user=u_01751 | device=d_002454 | ts=2026-06-16T04:47:09Z | amount=$3.99 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_4590973e4a0f991a | user=u_01751 | device=d_002454 | ts=2026-06-16T04:51:32Z | amount=$1.11 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_7d604c8db90f4671 | user=u_01814 | device=d_002544 | ts=2026-07-11T01:35:15Z | amount=$3.40 | merchant=GAMETOP CREDITS | first_on_device=False
+  txn=t_48b7535198cb89aa | user=u_01814 | device=d_002544 | ts=2026-07-11T01:50:28Z | amount=$0.73 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_28cc1b82e131b394 | user=u_01818 | device=d_002549 | ts=2026-07-15T06:59:37Z | amount=$3.55 | merchant=APPSTORE MICRO | first_on_device=False
+  txn=t_53115318a2fe74d0 | user=u_01818 | device=d_002549 | ts=2026-07-15T07:02:29Z | amount=$2.50 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_6b44a3b6d0b40578 | user=u_01818 | device=d_002549 | ts=2026-07-15T07:08:00Z | amount=$2.18 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_7aef9c3ec6b4205a | user=u_01882 | device=d_002640 | ts=2026-06-05T04:19:52Z | amount=$4.60 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_113c0b38f0ee93af | user=u_01882 | device=d_002640 | ts=2026-06-05T04:22:15Z | amount=$4.39 | merchant=DONATENOW ORG | first_on_device=False
+  txn=t_644825ea13d12928 | user=u_01882 | device=d_002640 | ts=2026-06-05T04:29:48Z | amount=$0.64 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_52d55895dc6eb973 | user=u_01882 | device=d_002640 | ts=2026-06-05T04:59:29Z | amount=$1.03 | merchant=CLOUDHOST BASIC | first_on_device=False
+  txn=t_531718e6922e5a3b | user=u_01889 | device=d_002649 | ts=2026-05-07T11:58:10Z | amount=$1.86 | merchant=VPN SECURE LTD | first_on_device=False
+  txn=t_66fd1738d3fa81fe | user=u_01889 | device=d_002649 | ts=2026-05-07T12:02:50Z | amount=$2.72 | merchant=WEBSERVICES PRO | first_on_device=False
+  txn=t_37224a62f646a9ee | user=u_01889 | device=d_002649 | ts=2026-05-07T12:09:43Z | amount=$4.92 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_7b2a3911f9b0ef06 | user=u_01889 | device=d_002649 | ts=2026-05-07T12:14:22Z | amount=$3.46 | merchant=QUICKSUB IO | first_on_device=False
+  txn=t_778e610526052106 | user=u_01903 | device=d_002666 | ts=2026-06-03T06:14:22Z | amount=$1.45 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_2f7e25e4184393cb | user=u_01951 | device=d_002733 | ts=2026-06-21T07:44:11Z | amount=$2.12 | merchant=GLOBALPAY NET | first_on_device=False
+  txn=t_66c730686866e449 | user=u_01951 | device=d_002733 | ts=2026-06-21T07:46:27Z | amount=$2.14 | merchant=ONLINE MKT | first_on_device=False
+  txn=t_5e16d3c633001cee | user=u_01951 | device=d_002733 | ts=2026-06-21T07:49:06Z | amount=$1.69 | merchant=DIGITALGOODS LLC | first_on_device=False
+  txn=t_3cde5987f58ed4c0 | user=u_01951 | device=d_002733 | ts=2026-06-21T07:54:15Z | amount=$4.25 | merchant=DONATENOW ORG | first_on_device=False
+
+=== Labeled Transactions: amount >= $5 (n=32) ===
+Transactions:   32
+Distinct users: 26
+
+Amount quantiles:
+  q=0.00: $330.63
+  q=0.05: $424.67
+  q=0.10: $463.38
+  q=0.25: $663.38
+  q=0.50: $975.90
+  q=0.75: $1,316.97
+  q=0.90: $1,441.68
+  q=0.95: $1,620.17
+  q=0.99: $1,738.50
+  q=1.00: $1,753.17
+  mean:   $987.37
+
+Top 15 normalized merchants:
+merchant_norm
+BEST BUY                   7
+LUXE ELECTRONICS OUTLET    5
+JEWELRY WHOLESALE CO       5
+APPLE                      5
+RESELL MARKET              4
+PREPAID DEPOT              4
+GIFTCARDS EXPRESS          2
+
+First txn for user on device: True=10 (31.2%), False=22
+  txn=t_03ac85d4180b9b13 | user=u_00213 | device=d_739614 | ts=2026-07-28T17:37:16Z | amount=$976.63 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_3743709201ec9e31 | user=u_00215 | device=d_815031 | ts=2026-07-22T10:32:49Z | amount=$581.30 | merchant=PREPAID DEPOT | first_on_device=False
+  txn=t_4c08b8a97020b810 | user=u_00261 | device=d_737139 | ts=2026-07-18T14:12:12Z | amount=$1705.86 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_278a54571a26cdd8 | user=u_00329 | device=d_949314 | ts=2026-06-21T18:01:18Z | amount=$403.93 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_542a87502148f538 | user=u_00428 | device=d_987869 | ts=2026-07-03T18:09:25Z | amount=$1167.16 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_3148913751c0f236 | user=u_00557 | device=d_773269 | ts=2026-07-18T17:50:49Z | amount=$1059.65 | merchant=BEST BUY | first_on_device=False
+  txn=t_0a2802aee55e0949 | user=u_00600 | device=d_839789 | ts=2026-07-16T21:04:28Z | amount=$673.69 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_54746f069f47846d | user=u_00676 | device=d_726059 | ts=2026-07-20T07:26:28Z | amount=$1063.84 | merchant=APPLE | first_on_device=True
+  txn=t_07cf9396780a75db | user=u_00686 | device=d_709067 | ts=2026-07-24T04:58:29Z | amount=$1753.17 | merchant=APPLE | first_on_device=False
+  txn=t_31ff3d9d2e0b38f7 | user=u_00785 | device=d_858104 | ts=2026-07-13T02:05:29Z | amount=$573.21 | merchant=BEST BUY | first_on_device=False
+  txn=t_78e40dabc3b30fb1 | user=u_00801 | device=d_788486 | ts=2026-07-20T15:01:17Z | amount=$453.89 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=True
+  txn=t_05b1ff92bceabcaa | user=u_00946 | device=d_932918 | ts=2026-07-08T08:59:16Z | amount=$1141.97 | merchant=BEST BUY | first_on_device=False
+  txn=t_111f4b2454178c37 | user=u_01040 | device=d_808534 | ts=2026-07-21T12:18:14Z | amount=$548.74 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_6fc7739cbb1dc94e | user=u_01222 | device=d_871301 | ts=2026-07-16T04:23:01Z | amount=$330.63 | merchant=RESELL MARKET | first_on_device=False
+  txn=t_724989024de7eed4 | user=u_01282 | device=d_864334 | ts=2026-06-20T21:54:36Z | amount=$1550.06 | merchant=BEST BUY | first_on_device=True
+  txn=t_4364bc9f6ce56d11 | user=u_01282 | device=d_864334 | ts=2026-06-21T00:08:36Z | amount=$781.84 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_239e34575c9f6974 | user=u_01282 | device=d_864334 | ts=2026-06-21T02:16:36Z | amount=$966.64 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_53516ab1c54a289e | user=u_01362 | device=d_859441 | ts=2026-06-29T06:54:37Z | amount=$632.46 | merchant=PREPAID DEPOT | first_on_device=False
+  txn=t_488e2a087910c27a | user=u_01367 | device=d_712924 | ts=2026-06-27T10:12:29Z | amount=$1308.45 | merchant=PREPAID DEPOT | first_on_device=True
+  txn=t_0ab360dc1aaa7b75 | user=u_01367 | device=d_712924 | ts=2026-06-27T10:18:29Z | amount=$948.85 | merchant=JEWELRY WHOLESALE CO | first_on_device=False
+  txn=t_2784a074eceba836 | user=u_01367 | device=d_712924 | ts=2026-06-27T10:33:29Z | amount=$441.63 | merchant=BEST BUY | first_on_device=False
+  txn=t_2200a6ed21df4a2b | user=u_01367 | device=d_712924 | ts=2026-06-27T14:08:29Z | amount=$975.18 | merchant=GIFTCARDS EXPRESS | first_on_device=False
+  txn=t_4e4dbf22836fd55f | user=u_01417 | device=d_905062 | ts=2026-06-27T12:33:56Z | amount=$1441.80 | merchant=PREPAID DEPOT | first_on_device=True
+  txn=t_1fc901bb220ab9a4 | user=u_01463 | device=d_857915 | ts=2026-06-29T17:29:27Z | amount=$1440.58 | merchant=APPLE | first_on_device=True
+  txn=t_3ac6ff0c11636ab1 | user=u_01542 | device=d_905902 | ts=2026-07-25T18:48:19Z | amount=$1342.52 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_013a20ecb57a68a2 | user=u_01626 | device=d_743104 | ts=2026-07-18T20:06:51Z | amount=$1346.80 | merchant=APPLE | first_on_device=True
+  txn=t_3ffc97899c6dfb62 | user=u_01633 | device=d_937470 | ts=2026-07-18T21:39:16Z | amount=$860.05 | merchant=RESELL MARKET | first_on_device=True
+  txn=t_61395772bf63c5df | user=u_01770 | device=d_865092 | ts=2026-06-25T01:31:10Z | amount=$1046.26 | merchant=APPLE | first_on_device=False
+  txn=t_47052307d17b0847 | user=u_01773 | device=d_708294 | ts=2026-07-03T20:11:06Z | amount=$1074.74 | merchant=BEST BUY | first_on_device=True
+  txn=t_7c7ea88987fd328f | user=u_01773 | device=d_708294 | ts=2026-07-03T22:45:06Z | amount=$697.80 | merchant=LUXE ELECTRONICS OUTLET | first_on_device=False
+  txn=t_6b23b121bb8e8aad | user=u_01847 | device=d_768933 | ts=2026-07-19T22:15:47Z | amount=$866.08 | merchant=BEST BUY | first_on_device=True
+  txn=t_2a71aba17c3ec7eb | user=u_01863 | device=d_741671 | ts=2026-07-17T02:56:45Z | amount=$1440.47 | merchant=GIFTCARDS EXPRESS | first_on_device=False
+

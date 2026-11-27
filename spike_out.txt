@@ -1,0 +1,12 @@
+﻿=== Daily Spend Baseline (Debits Only) ===
+Valid debits:      999955
+Total user-days:   165387
+Distinct users:    2000
+Total labeled:     190
+
+=== Daily Spend Spikes (> K * user_median_daily_spend and > $500) ===
+            rule | user_days |    txns | users | labeled_hits | hits_ge5
+------------------------------------------------------------------------
+> 3x & >$500   |      1755 |   10047 |   668 |           29 |       29
+> 5x & >$500   |       786 |    3773 |   399 |           29 |       29
+>10x & >$500   |       273 |    1229 |   166 |           28 |       28
